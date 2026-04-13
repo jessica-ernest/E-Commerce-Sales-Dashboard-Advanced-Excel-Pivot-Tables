@@ -400,11 +400,10 @@ and Jun could lift the lower months.
 ## 🛠️ Tools Used
 Microsoft Excel · Pivot Tables (22) · Pivot Charts ·
 Slicers · Timeline Slicer · Map Charts ·
-Advanced Dark Theme Formatting · E-Commerce Analytics ·
-Bangladesh Divisional Analysis · International Sales
+Advanced Dark Theme Formatting · E-Commerce Analytics · International Sales
 
 ---
 
 ## 📸 Dashboard Screenshots
-![Operations Overview - Page 1](ecommerce-page1.png)
-![Customer & Global Analysis - Page 2](ecommerce-page2.png)
+![Operations Overview - Page 1](https://raw.githubusercontent.com/jessica-ernest/E-Commerce-Sales-Dashboard-Advanced-Excel-Pivot-Tables/main/WhatsApp%20Image%202026-04-13%20at%2013.44.08.jpeg)
+![Customer & Global Analysis - Page 2](https://raw.githubusercontent.com/jessica-ernest/E-Commerce-Sales-Dashboard-Advanced-Excel-Pivot-Tables/main/WhatsApp%20Image%202026-04-13%20at%2013.44.08%20(1).jpeg)
